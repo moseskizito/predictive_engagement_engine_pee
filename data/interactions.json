@@ -1,0 +1,24 @@
+[
+  {
+    "interaction_id": "INT-001",
+    "customer_id": "CUST-10001",
+    "banker_id": "BNK-001",
+    "recommendation_id": "NBA-001",
+    "channel": "relationship_visit",
+    "interaction_date": "2026-05-22T09:30:00+03:00",
+    "sentiment": "positive",
+    "outcome": "follow_up",
+    "notes": "Customer interested in a working-capital review after next invoice cycle."
+  },
+  {
+    "interaction_id": "INT-002",
+    "customer_id": "CUST-10002",
+    "banker_id": "BNK-002",
+    "recommendation_id": "NBA-002",
+    "channel": "phone",
+    "interaction_date": "2026-05-22T11:00:00+03:00",
+    "sentiment": "neutral",
+    "outcome": "resolved",
+    "notes": "Fee explanation provided. Banker scheduled package review."
+  }
+]

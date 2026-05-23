@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>EngageIQ Decision Hub</title>
+    <meta
+      name="description"
+      content="Enterprise AI-driven client engagement and decision intelligence platform for banker conversations, NBA recommendations, experimentation, and responsible AI governance."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Product navigation">
+        <a class="brand" href="#overview" aria-label="EngageIQ Decision Hub">
+          <span class="brand-mark">EIQ</span>
+          <span>
+            <strong>EngageIQ</strong>
+            <small>Decision Hub</small>
+          </span>
+        </a>
+
+        <nav class="nav-list" aria-label="Main">
+          <a href="#overview" class="nav-link active">
+            <span class="nav-icon" aria-hidden="true">01</span>
+            Overview
+          </a>
+          <a href="#cockpit" class="nav-link">
+            <span class="nav-icon" aria-hidden="true">02</span>
+            Banker cockpit
+          </a>
+          <a href="#recommendations" class="nav-link">
+            <span class="nav-icon" aria-hidden="true">03</span>
+            NBA engine
+          </a>
+          <a href="#experiments" class="nav-link">
+            <span class="nav-icon" aria-hidden="true">04</span>
+            Experiments
+          </a>
+          <a href="#governance" class="nav-link">
+            <span class="nav-icon" aria-hidden="true">05</span>
+            Responsible AI
+          </a>
+        </nav>
+
+        <div class="sidebar-block">
+          <p class="label">Operating cycle</p>
+          <strong>May 21, 2026</strong>
+          <span>Commercial banking portfolio</span>
+        </div>
+
+        <div class="sidebar-block compact">
+          <p class="label">Model stack</p>
+          <span>Propensity 4.8</span>
+          <span>Churn risk 3.2</span>
+          <span>NBA policy 2.6</span>
+        </div>
+      </aside>
+
+      <main class="workspace">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Enterprise decision intelligence</p>
+            <h1>Client engagement command center</h1>
+          </div>
+          <div class="top-actions" aria-label="Workspace controls">
+            <button class="icon-button" type="button" aria-label="Refresh decisions">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M20 12a8 8 0 1 1-2.3-5.7" />
+                <path d="M20 4v6h-6" />
+              </svg>
+            </button>
+            <button class="primary-action" type="button">Publish banker brief</button>
+          </div>
+        </header>
+
+        <section id="overview" class="control-band" aria-label="Decision controls">
+          <div>
+            <p class="label">Portfolio objective</p>
+            <div class="segmented-control" role="group" aria-label="Portfolio objective">
+              <button type="button" class="segment active" data-objective="growth">
+                Growth
+              </button>
+              <button type="button" class="segment" data-objective="retention">
+                Retention
+              </button>
+              <button type="button" class="segment" data-objective="outcomes">
+                Outcomes
+              </button>
+            </div>
+          </div>
+
+          <label class="field">
+            <span>Channel</span>
+            <select id="channelFilter">
+              <option value="all">All channels</option>
+              <option value="branch">Branch</option>
+              <option value="phone">Phone</option>
+              <option value="relationship_visit">Relationship visit</option>
+              <option value="digital">Digital</option>
+            </select>
+          </label>
+
+          <label class="field range-field">
+            <span>Minimum confidence <strong id="confidenceValue">72%</strong></span>
+            <input id="confidenceRange" type="range" min="60" max="92" value="72" />
+          </label>
+
+          <label class="switch-field">
+            <input id="riskPosture" type="checkbox" />
+            <span class="switch-track" aria-hidden="true"></span>
+            <span>Conservative policy</span>
+          </label>
+        </section>
+
+        <section class="kpi-grid" aria-label="Executive metrics">
+          <article class="kpi-card">
+            <span class="label">Prioritized clients</span>
+            <strong id="kpiClients">18,240</strong>
+            <small id="kpiClientsDelta">+12.4% action coverage</small>
+          </article>
+          <article class="kpi-card">
+            <span class="label">Expected uplift</span>
+            <strong id="kpiUplift">$8.7M</strong>
+            <small id="kpiUpliftDelta">Modeled net revenue</small>
+          </article>
+          <article class="kpi-card">
+            <span class="label">Outcome protection</span>
+            <strong id="kpiProtection">91%</strong>
+            <small id="kpiProtectionDelta">Fairness and suitability cleared</small>
+          </article>
+          <article class="kpi-card">
+            <span class="label">Experiment velocity</span>
+            <strong id="kpiVelocity">38</strong>
+            <small id="kpiVelocityDelta">Live cells across campaigns</small>
+          </article>
+        </section>
+
+        <section class="dashboard-grid">
+          <article class="panel signal-panel">
+            <div class="panel-header">
+              <div>
+                <p class="label">Customer analytics</p>
+                <h2>Signal map</h2>
+              </div>
+              <span id="signalMode" class="status-pill positive">Growth mode</span>
+            </div>
+            <div class="signal-visual" aria-label="Client signal network">
+              <svg viewBox="0 0 660 240" role="img" aria-labelledby="signalTitle">
+                <title id="signalTitle">Client signal network showing customer analytics, model scoring, NBA policy, and governance checkpoints</title>
+                <defs>
+                  <linearGradient id="lineGradient" x1="0" x2="1">
+                    <stop offset="0%" stop-color="#148f77" />
+                    <stop offset="52%" stop-color="#4263eb" />
+                    <stop offset="100%" stop-color="#d97706" />
+                  </linearGradient>
+                </defs>
+                <path d="M80 112 C170 32 240 58 315 118 S475 208 586 96" />
+                <path d="M104 166 C198 188 276 160 348 98 S498 28 594 148" class="muted-path" />
+                <g>
+                  <circle cx="80" cy="112" r="34" />
+                  <text x="80" y="108">CRM</text>
+                  <text x="80" y="126">signals</text>
+                </g>
+                <g>
+                  <circle cx="218" cy="70" r="29" />
+                  <text x="218" y="68">Risk</text>
+                  <text x="218" y="84">score</text>
+                </g>
+                <g>
+                  <circle cx="342" cy="118" r="38" />
+                  <text x="342" y="114">NBA</text>
+                  <text x="342" y="132">policy</text>
+                </g>
+                <g>
+                  <circle cx="492" cy="188" r="29" />
+                  <text x="492" y="186">Test</text>
+                  <text x="492" y="202">cell</text>
+                </g>
+                <g>
+                  <circle cx="586" cy="96" r="34" />
+                  <text x="586" y="92">RAI</text>
+                  <text x="586" y="110">gate</text>
+                </g>
+              </svg>
+            </div>
+            <div id="signalBars" class="signal-bars" aria-label="Customer analytics distribution"></div>
+          </article>
+
+          <article class="panel" id="cockpit">
+            <div class="panel-header">
+              <div>
+                <p class="label">Banker cockpit</p>
+                <h2>Priority conversations</h2>
+              </div>
+              <span id="conversationCount" class="status-pill">6 ready</span>
+            </div>
+            <div id="clientList" class="client-list"></div>
+          </article>
+
+          <article class="panel recommendation-panel" id="recommendations">
+            <div class="panel-header">
+              <div>
+                <p class="label">Next best action</p>
+                <h2>Recommendation queue</h2>
+              </div>
+              <span id="policyBadge" class="status-pill positive">Policy cleared</span>
+            </div>
+            <div id="recommendationList" class="recommendation-list"></div>
+          </article>
+
+          <article class="panel conversation-panel">
+            <div class="panel-header">
+              <div>
+                <p class="label">Conversation intelligence</p>
+                <h2 id="selectedClientName">Aster Foods Group</h2>
+              </div>
+              <span id="selectedClientRisk" class="status-pill caution">Medium risk</span>
+            </div>
+            <div class="brief-grid">
+              <div>
+                <span class="label">Recommended opener</span>
+                <p id="talkTrack" class="brief-text">
+                  Lead with working-capital timing, then introduce dynamic invoice finance with a 90-day adoption checkpoint.
+                </p>
+              </div>
+              <div>
+                <span class="label">Model reason</span>
+                <p id="modelReason" class="brief-text">
+                  Cash-flow volatility improved while supplier payment pressure increased over the last two cycles.
+                </p>
+              </div>
+              <div>
+                <span class="label">Customer outcome</span>
+                <strong id="customerOutcome">Lower payment stress</strong>
+              </div>
+              <div>
+                <span class="label">Commercial outcome</span>
+                <strong id="commercialOutcome">$420K annualized value</strong>
+              </div>
+            </div>
+          </article>
+
+          <article class="panel table-panel" id="experiments">
+            <div class="panel-header">
+              <div>
+                <p class="label">Experimentation framework</p>
+                <h2>Campaign test cells</h2>
+              </div>
+              <span id="winnerBadge" class="status-pill positive">2 winners</span>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Experiment</th>
+                    <th>Audience</th>
+                    <th>Lift</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody id="experimentTable"></tbody>
+              </table>
+            </div>
+          </article>
+
+          <article class="panel governance-panel" id="governance">
+            <div class="panel-header">
+              <div>
+                <p class="label">Responsible AI governance</p>
+                <h2>Decision controls</h2>
+              </div>
+              <span id="raiBadge" class="status-pill positive">Audit ready</span>
+            </div>
+            <div id="governanceList" class="governance-list"></div>
+          </article>
+        </section>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

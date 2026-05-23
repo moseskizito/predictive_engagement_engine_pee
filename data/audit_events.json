@@ -1,0 +1,34 @@
+[
+  {
+    "audit_event_id": "AUD-001",
+    "timestamp": "2026-05-21T08:30:00+03:00",
+    "actor_type": "system",
+    "actor_id": "nba-policy-2.6",
+    "event_type": "recommendation_created",
+    "entity_type": "recommendation",
+    "entity_id": "NBA-001",
+    "before": null,
+    "after": {
+      "status": "assigned",
+      "confidence": 0.86,
+      "assigned_banker_id": "BNK-001"
+    },
+    "reason": "Customer met working-capital propensity, suitability, and channel eligibility rules."
+  },
+  {
+    "audit_event_id": "AUD-002",
+    "timestamp": "2026-05-21T10:06:00+03:00",
+    "actor_type": "system",
+    "actor_id": "rai-gateway-1.4",
+    "event_type": "governance_checked",
+    "entity_type": "recommendation",
+    "entity_id": "NBA-003",
+    "before": {
+      "review_status": "not_required"
+    },
+    "after": {
+      "review_status": "pending"
+    },
+    "reason": "Vulnerability flag requires human review before action."
+  }
+]

@@ -1,0 +1,77 @@
+[
+  {
+    "recommendation_id": "NBA-001",
+    "customer_id": "CUST-10001",
+    "action_id": "ACT-001",
+    "assigned_banker_id": "BNK-001",
+    "objective": "growth",
+    "confidence": 0.86,
+    "priority_score": 91,
+    "expected_value": {
+      "amount_usd": 420000,
+      "value_type": "annualized_revenue"
+    },
+    "customer_outcome": "Lower payment stress",
+    "commercial_outcome": "Increased working-capital revenue",
+    "explanation": "Cash-flow volatility improved while supplier payment pressure increased over the last two cycles.",
+    "talk_track": "Lead with working-capital timing, then introduce dynamic invoice finance with a 90-day adoption checkpoint.",
+    "guardrails": {
+      "suitability": "passed",
+      "fairness": "passed",
+      "privacy": "passed",
+      "human_review_required": false
+    },
+    "status": "assigned",
+    "created_at": "2026-05-21T08:30:00+03:00"
+  },
+  {
+    "recommendation_id": "NBA-002",
+    "customer_id": "CUST-10002",
+    "action_id": "ACT-002",
+    "assigned_banker_id": "BNK-002",
+    "objective": "retention",
+    "confidence": 0.88,
+    "priority_score": 94,
+    "expected_value": {
+      "amount_usd": 390000,
+      "value_type": "revenue_preserved"
+    },
+    "customer_outcome": "Improved fee clarity",
+    "commercial_outcome": "Reduced attrition",
+    "explanation": "Service calls about fees spiked and competitor search intent appeared after the last statement cycle.",
+    "talk_track": "Acknowledge recent fee questions, clarify the pricing basis, and offer a package review tied to usage patterns.",
+    "guardrails": {
+      "suitability": "passed",
+      "fairness": "passed",
+      "privacy": "passed",
+      "human_review_required": false
+    },
+    "status": "new",
+    "created_at": "2026-05-21T09:15:00+03:00"
+  },
+  {
+    "recommendation_id": "NBA-003",
+    "customer_id": "CUST-10003",
+    "action_id": "ACT-003",
+    "assigned_banker_id": "BNK-003",
+    "objective": "customer_outcome",
+    "confidence": 0.84,
+    "priority_score": 89,
+    "expected_value": {
+      "amount_usd": 96000,
+      "value_type": "loss_avoided"
+    },
+    "customer_outcome": "More affordable repayment",
+    "commercial_outcome": "Lower default risk",
+    "explanation": "Income volatility and card utilization show rising payment stress, while hardship eligibility is likely.",
+    "talk_track": "Lead with support options, confirm affordability, and route to a restructure path with clear repayment choices.",
+    "guardrails": {
+      "suitability": "review_required",
+      "fairness": "passed",
+      "privacy": "passed",
+      "human_review_required": true
+    },
+    "status": "assigned",
+    "created_at": "2026-05-21T10:05:00+03:00"
+  }
+]

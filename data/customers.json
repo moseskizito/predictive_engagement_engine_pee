@@ -1,0 +1,107 @@
+[
+  {
+    "customer_id": "CUST-10001",
+    "customer_type": "commercial",
+    "name": "Aster Foods Group",
+    "segment": "Commercial Banking",
+    "industry": "Food distribution",
+    "relationship_tier": "Priority",
+    "assigned_banker_id": "BNK-001",
+    "financial_profile": {
+      "annual_revenue_usd": 12400000,
+      "average_deposit_balance_usd": 1850000,
+      "loan_balance_usd": 3200000,
+      "product_count": 5,
+      "estimated_wallet_share": 0.42
+    },
+    "engagement_profile": {
+      "preferred_channel": "relationship_visit",
+      "last_contact_date": "2026-05-14",
+      "sentiment": "positive",
+      "digital_activity_30d": 18,
+      "complaints_90d": 0
+    },
+    "risk_profile": {
+      "churn_risk_band": "medium",
+      "credit_risk_band": "low",
+      "vulnerability_flag": false,
+      "conduct_restriction": false,
+      "suitability_notes": "Eligible for working-capital solutions after affordability review."
+    },
+    "consent_profile": {
+      "marketing_allowed": true,
+      "data_use_allowed": true,
+      "restricted_channels": []
+    }
+  },
+  {
+    "customer_id": "CUST-10002",
+    "customer_type": "commercial",
+    "name": "Marula Logistics",
+    "segment": "Commercial Banking",
+    "industry": "Logistics",
+    "relationship_tier": "Priority",
+    "assigned_banker_id": "BNK-002",
+    "financial_profile": {
+      "annual_revenue_usd": 18800000,
+      "average_deposit_balance_usd": 920000,
+      "loan_balance_usd": 5400000,
+      "product_count": 4,
+      "estimated_wallet_share": 0.31
+    },
+    "engagement_profile": {
+      "preferred_channel": "phone",
+      "last_contact_date": "2026-05-10",
+      "sentiment": "frustrated",
+      "digital_activity_30d": 12,
+      "complaints_90d": 2
+    },
+    "risk_profile": {
+      "churn_risk_band": "high",
+      "credit_risk_band": "medium",
+      "vulnerability_flag": false,
+      "conduct_restriction": false,
+      "suitability_notes": "Retention conversation should address fee transparency before any product offer."
+    },
+    "consent_profile": {
+      "marketing_allowed": true,
+      "data_use_allowed": true,
+      "restricted_channels": ["sms"]
+    }
+  },
+  {
+    "customer_id": "CUST-10003",
+    "customer_type": "individual",
+    "name": "Solace Household",
+    "segment": "Retail Banking",
+    "industry": "Household",
+    "relationship_tier": "Standard",
+    "assigned_banker_id": "BNK-003",
+    "financial_profile": {
+      "annual_revenue_usd": 68000,
+      "average_deposit_balance_usd": 4200,
+      "loan_balance_usd": 28000,
+      "product_count": 3,
+      "estimated_wallet_share": 0.58
+    },
+    "engagement_profile": {
+      "preferred_channel": "branch",
+      "last_contact_date": "2026-05-18",
+      "sentiment": "anxious",
+      "digital_activity_30d": 7,
+      "complaints_90d": 0
+    },
+    "risk_profile": {
+      "churn_risk_band": "medium",
+      "credit_risk_band": "medium",
+      "vulnerability_flag": true,
+      "conduct_restriction": false,
+      "suitability_notes": "Route through financial-health support before commercial offers."
+    },
+    "consent_profile": {
+      "marketing_allowed": false,
+      "data_use_allowed": true,
+      "restricted_channels": ["email", "sms"]
+    }
+  }
+]

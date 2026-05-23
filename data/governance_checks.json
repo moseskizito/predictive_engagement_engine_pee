@@ -1,0 +1,38 @@
+[
+  {
+    "governance_check_id": "GOV-001",
+    "entity_type": "model",
+    "entity_id": "MDL-001",
+    "check_type": "fairness",
+    "result": "passed",
+    "score": 0.96,
+    "details": "Protected-class proxy skew remains within approved tolerance.",
+    "reviewer": "Responsible AI Office",
+    "review_status": "approved",
+    "checked_at": "2026-05-20T16:20:00+03:00"
+  },
+  {
+    "governance_check_id": "GOV-002",
+    "entity_type": "recommendation",
+    "entity_id": "NBA-003",
+    "check_type": "human_review",
+    "result": "review_required",
+    "score": 0.74,
+    "details": "Vulnerability flag requires human review before banker action.",
+    "reviewer": "Financial Health Team",
+    "review_status": "pending",
+    "checked_at": "2026-05-21T10:06:00+03:00"
+  },
+  {
+    "governance_check_id": "GOV-003",
+    "entity_type": "experiment",
+    "entity_id": "EXP-002",
+    "check_type": "audit",
+    "result": "passed",
+    "score": 0.93,
+    "details": "Winner selection includes sample size, lift, guardrail metrics, and decision rationale.",
+    "reviewer": "Experimentation Lead",
+    "review_status": "approved",
+    "checked_at": "2026-05-21T12:00:00+03:00"
+  }
+]

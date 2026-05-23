@@ -1,0 +1,38 @@
+[
+  {
+    "banker_id": "BNK-001",
+    "name": "N. Okello",
+    "role": "Relationship Manager",
+    "portfolio": "Commercial Banking",
+    "region": "East Africa",
+    "capacity": {
+      "daily_conversation_limit": 12,
+      "weekly_conversation_limit": 48
+    },
+    "permissions": ["view_recommendations", "complete_recommendations", "request_credit_review"]
+  },
+  {
+    "banker_id": "BNK-002",
+    "name": "L. Carter",
+    "role": "Relationship Manager",
+    "portfolio": "Commercial Banking",
+    "region": "East Africa",
+    "capacity": {
+      "daily_conversation_limit": 10,
+      "weekly_conversation_limit": 40
+    },
+    "permissions": ["view_recommendations", "complete_recommendations", "escalate_service_case"]
+  },
+  {
+    "banker_id": "BNK-003",
+    "name": "C. Wambui",
+    "role": "Branch Banker",
+    "portfolio": "Retail Banking",
+    "region": "East Africa",
+    "capacity": {
+      "daily_conversation_limit": 18,
+      "weekly_conversation_limit": 72
+    },
+    "permissions": ["view_recommendations", "complete_recommendations", "route_to_financial_health"]
+  }
+]

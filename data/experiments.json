@@ -1,0 +1,54 @@
+[
+  {
+    "experiment_id": "EXP-001",
+    "campaign_id": "CMP-001",
+    "hypothesis": "A working-capital conversation opener produces higher acceptance than a product-led opener.",
+    "variants": [
+      {
+        "variant_id": "control",
+        "name": "Product-led opener",
+        "allocation": 0.5
+      },
+      {
+        "variant_id": "treatment",
+        "name": "Working-capital timing opener",
+        "allocation": 0.5
+      }
+    ],
+    "primary_metric": "accepted_recommendation_rate",
+    "guardrail_metrics": ["complaint_rate", "suitability_override_rate"],
+    "status": "live",
+    "results": {
+      "sample_size": 1840,
+      "observed_lift": 0.084,
+      "confidence_interval": [0.051, 0.117],
+      "decision": "continue"
+    }
+  },
+  {
+    "experiment_id": "EXP-002",
+    "campaign_id": "CMP-002",
+    "hypothesis": "Fee transparency outreach reduces churn indicators for customers with recent pricing complaints.",
+    "variants": [
+      {
+        "variant_id": "control",
+        "name": "Standard service callback",
+        "allocation": 0.4
+      },
+      {
+        "variant_id": "treatment",
+        "name": "Fee transparency script",
+        "allocation": 0.6
+      }
+    ],
+    "primary_metric": "retained_balance_rate",
+    "guardrail_metrics": ["repeat_complaint_rate", "opt_out_rate"],
+    "status": "winner_selected",
+    "results": {
+      "sample_size": 1160,
+      "observed_lift": 0.072,
+      "confidence_interval": [0.038, 0.106],
+      "decision": "scale_treatment"
+    }
+  }
+]

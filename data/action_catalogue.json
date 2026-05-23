@@ -1,0 +1,46 @@
+[
+  {
+    "action_id": "ACT-001",
+    "action_name": "Dynamic invoice finance",
+    "action_type": "product_offer",
+    "objective": "growth",
+    "eligible_channels": ["relationship_visit", "phone"],
+    "required_permissions": ["request_credit_review"],
+    "suitability_rules": [
+      "customer_type must be commercial or SME",
+      "credit_risk_band must not be high",
+      "data_use_allowed must be true"
+    ],
+    "expected_customer_benefit": "Lower supplier payment stress and better working-capital timing.",
+    "expected_commercial_benefit": "Increased lending revenue and stronger primary-bank relationship."
+  },
+  {
+    "action_id": "ACT-002",
+    "action_name": "Fee transparency outreach",
+    "action_type": "service_recovery",
+    "objective": "retention",
+    "eligible_channels": ["phone", "branch", "relationship_visit"],
+    "required_permissions": ["escalate_service_case"],
+    "suitability_rules": [
+      "complaints_90d must be greater than 0 or sentiment must be frustrated",
+      "marketing_allowed is not required for service communication"
+    ],
+    "expected_customer_benefit": "Clearer pricing, fewer surprises, and improved service confidence.",
+    "expected_commercial_benefit": "Reduced attrition and preserved balances."
+  },
+  {
+    "action_id": "ACT-003",
+    "action_name": "Debt restructure path",
+    "action_type": "financial_health_support",
+    "objective": "customer_outcome",
+    "eligible_channels": ["branch", "phone"],
+    "required_permissions": ["route_to_financial_health"],
+    "suitability_rules": [
+      "vulnerability_flag must be reviewed",
+      "offer must use no pressure language",
+      "commercial offer must not be presented before support options"
+    ],
+    "expected_customer_benefit": "More affordable repayment and reduced financial stress.",
+    "expected_commercial_benefit": "Lower default risk and better long-term customer outcome."
+  }
+]

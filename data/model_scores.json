@@ -1,0 +1,44 @@
+[
+  {
+    "score_id": "SCR-001",
+    "customer_id": "CUST-10001",
+    "model_id": "MDL-001",
+    "score": 0.86,
+    "score_band": "high",
+    "drivers": [
+      "Supplier payment pressure increased",
+      "Cash-flow volatility improved",
+      "Invoice volume increased over last two cycles"
+    ],
+    "valid_from": "2026-05-20",
+    "expires_at": "2026-06-20"
+  },
+  {
+    "score_id": "SCR-002",
+    "customer_id": "CUST-10002",
+    "model_id": "MDL-002",
+    "score": 0.88,
+    "score_band": "high",
+    "drivers": [
+      "Recent fee complaints",
+      "Competitor search behaviour detected",
+      "Reduced deposit balances"
+    ],
+    "valid_from": "2026-05-20",
+    "expires_at": "2026-06-20"
+  },
+  {
+    "score_id": "SCR-003",
+    "customer_id": "CUST-10003",
+    "model_id": "MDL-003",
+    "score": 0.84,
+    "score_band": "high",
+    "drivers": [
+      "Income volatility increased",
+      "Card utilization rising",
+      "Emergency savings buffer below threshold"
+    ],
+    "valid_from": "2026-05-20",
+    "expires_at": "2026-06-20"
+  }
+]

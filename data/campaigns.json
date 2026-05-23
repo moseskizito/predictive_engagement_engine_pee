@@ -1,0 +1,35 @@
+[
+  {
+    "campaign_id": "CMP-001",
+    "campaign_name": "Working Capital Growth Sprint",
+    "objective": "growth",
+    "audience_definition": {
+      "segment": ["Commercial Banking", "SME Banking"],
+      "minimum_propensity_score": 0.72,
+      "excluded_risk_bands": ["high_credit_risk"],
+      "required_permissions": ["data_use_allowed"]
+    },
+    "channels": ["relationship_visit", "phone"],
+    "start_date": "2026-05-15",
+    "end_date": "2026-07-15",
+    "owner": "Commercial Growth",
+    "status": "live",
+    "success_metrics": ["accepted_recommendations", "annualized_revenue", "customer_outcome_score"]
+  },
+  {
+    "campaign_id": "CMP-002",
+    "campaign_name": "Retention Recovery",
+    "objective": "retention",
+    "audience_definition": {
+      "minimum_churn_score": 0.7,
+      "complaints_90d_minimum": 1,
+      "excluded_customers": []
+    },
+    "channels": ["phone", "branch"],
+    "start_date": "2026-05-01",
+    "end_date": "2026-06-30",
+    "owner": "Retention Analytics",
+    "status": "live",
+    "success_metrics": ["retained_balance", "complaint_resolution_rate", "relationship_health_score"]
+  }
+]

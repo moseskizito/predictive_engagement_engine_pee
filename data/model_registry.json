@@ -1,0 +1,62 @@
+[
+  {
+    "model_id": "MDL-001",
+    "model_name": "Working Capital Propensity",
+    "model_type": "propensity",
+    "version": "4.8",
+    "owner": "Decision Science",
+    "status": "approved",
+    "training_window": {
+      "start_date": "2024-01-01",
+      "end_date": "2025-12-31"
+    },
+    "target_definition": "Probability that a commercial customer will benefit from and accept a working-capital action within 60 days.",
+    "approved_use_cases": ["nba_recommendation", "campaign_audience_selection"],
+    "monitoring_metrics": {
+      "auc": 0.81,
+      "calibration_error": 0.04,
+      "population_stability_index": 0.08,
+      "fairness_review_status": "passed"
+    }
+  },
+  {
+    "model_id": "MDL-002",
+    "model_name": "Relationship Churn Risk",
+    "model_type": "churn",
+    "version": "3.2",
+    "owner": "Retention Analytics",
+    "status": "approved",
+    "training_window": {
+      "start_date": "2024-04-01",
+      "end_date": "2026-03-31"
+    },
+    "target_definition": "Probability that a customer will materially reduce balances, products, or relationship activity within 90 days.",
+    "approved_use_cases": ["retention_prioritisation", "service_recovery"],
+    "monitoring_metrics": {
+      "auc": 0.79,
+      "calibration_error": 0.05,
+      "population_stability_index": 0.11,
+      "fairness_review_status": "passed"
+    }
+  },
+  {
+    "model_id": "MDL-003",
+    "model_name": "Financial Health Support Need",
+    "model_type": "financial_health",
+    "version": "4.0",
+    "owner": "Responsible Banking",
+    "status": "approved",
+    "training_window": {
+      "start_date": "2024-07-01",
+      "end_date": "2026-02-28"
+    },
+    "target_definition": "Likelihood that a customer needs affordability, repayment, or emergency-buffer support.",
+    "approved_use_cases": ["customer_outcome_prioritisation", "human_review_routing"],
+    "monitoring_metrics": {
+      "auc": 0.76,
+      "calibration_error": 0.06,
+      "population_stability_index": 0.07,
+      "fairness_review_status": "passed"
+    }
+  }
+]
